@@ -19,6 +19,15 @@ toggleButton.addEventListener("click", toggleLamp);
 function toggleLamp() {
     const lamp = document.getElementById("lamp");
     const lampStatus = lamp.alt;
-    console.log(lamp)
-    console.log(lampStatus);
+    if (lampStatus == "OFF") { 
+        lamp.src = "assets/img/yellow_lamp.png" ;
+        lamp.alt = "ON";
+        toggleButton.innerHTML="Spegni";
+    }
+    else {
+        lamp.src = "assets/img/white_lamp.png" ;
+        lamp.alt = "OFF";
+        toggleButton.innerHTML="Accendi";
+    }
+    
 }
