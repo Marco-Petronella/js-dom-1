@@ -23,11 +23,15 @@ function toggleLamp() {
         lamp.src = "assets/img/yellow_lamp.png" ;
         lamp.alt = "ON";
         toggleButton.innerHTML="Spegni";
+        includeToggleButton.innerHTML="Spegni";
+
     }
     else {
         lamp.src = "assets/img/white_lamp.png" ;
         lamp.alt = "OFF";
         toggleButton.innerHTML="Accendi";
+        includeToggleButton.innerHTML="Accendi";
+
     }   
 }
 
@@ -37,11 +41,13 @@ includeToggleButton.addEventListener("click", function() {
     if (lamp.src.includes("white")) { 
             lamp.src = "assets/img/yellow_lamp.png" ;
             lamp.alt = "ON";
+            toggleButton.innerHTML="Spegni";
             includeToggleButton.innerHTML="Spegni";
     }
         else {
             lamp.src = "assets/img/white_lamp.png" ;
             lamp.alt = "OFF";
+            toggleButton.innerHTML="Accendi";
             includeToggleButton.innerHTML="Accendi";
     }   
 } );
