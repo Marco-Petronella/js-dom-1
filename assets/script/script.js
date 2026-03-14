@@ -28,6 +28,20 @@ function toggleLamp() {
         lamp.src = "assets/img/white_lamp.png" ;
         lamp.alt = "OFF";
         toggleButton.innerHTML="Accendi";
-    }
-    
+    }   
 }
+
+const includeToggleButton = document.getElementById("includes-toggle-button");
+includeToggleButton.addEventListener("click", function() {
+    const lamp = document.getElementById("lamp");
+    if (lamp.src.includes("white")) { 
+            lamp.src = "assets/img/yellow_lamp.png" ;
+            lamp.alt = "ON";
+            includeToggleButton.innerHTML="Spegni";
+    }
+        else {
+            lamp.src = "assets/img/white_lamp.png" ;
+            lamp.alt = "OFF";
+            includeToggleButton.innerHTML="Accendi";
+    }   
+} );
