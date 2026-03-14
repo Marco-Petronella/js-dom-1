@@ -12,3 +12,13 @@ Facciamo accendi e spegni:
 
 Al primo click la lampadina si accende e nel bottone compare la scritta "Spegni"
 Al secondo click la lampadina si spegne e nel bottone compare la scritta "Accendi"*/
+
+const toggleButton = document.getElementById("toggle-button");
+toggleButton.addEventListener("click", toggleLamp);
+
+function toggleLamp() {
+    const lamp = document.getElementById("lamp");
+    const lampStatus = lamp.alt;
+    console.log(lamp)
+    console.log(lampStatus);
+}
